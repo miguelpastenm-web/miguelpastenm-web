@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Miguel Pastén, estudiante de Ingeniería en Informática: bases de datos, ciencia de datos y sistemas multiagente">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#132a3f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="60" y="78" font-size="22" fill="#5eead4">SELECT * FROM estudiantes WHERE curiosidad = 'alta';</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="58" y="152" font-size="60" font-weight="700" fill="#f8fafc">Miguel Pastén</text>
+    <text x="60" y="198" font-size="27" fill="#cbd5e1">Estudiante de Ingeniería en Informática · Duoc UC</text>
+    <text x="60" y="256" font-size="23" fill="#7dd3fc">Bases de datos · Ciencia de datos · Sistemas multiagente</text>
+  </g>
+
+  <!-- Agentes conectados a una base de datos -->
+  <g stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 6" fill="none" opacity="0.7">
+    <path d="M1010 160 L890 78"/>
+    <path d="M1010 160 L1130 82"/>
+    <path d="M1010 160 L1010 276"/>
+    <path d="M890 78 L1130 82"/>
+  </g>
+  <g fill="#0b1220" stroke="#5eead4" stroke-width="3">
+    <circle cx="890" cy="78" r="24"/>
+    <circle cx="1130" cy="82" r="24"/>
+    <circle cx="1010" cy="276" r="24"/>
+  </g>
+  <g fill="#5eead4">
+    <circle cx="890" cy="78" r="7"/>
+    <circle cx="1130" cy="82" r="7"/>
+    <circle cx="1010" cy="276" r="7"/>
+  </g>
+  <g fill="#102338" stroke="#7dd3fc" stroke-width="3">
+    <path d="M962 130 v60 c0 9 21 16 48 16 s48 -7 48 -16 v-60"/>
+    <ellipse cx="1010" cy="130" rx="48" ry="16"/>
+    <path d="M962 150 c0 9 21 16 48 16 s48 -7 48 -16 M962 170 c0 9 21 16 48 16 s48 -7 48 -16" fill="none"/>
+  </g>
+</svg>
