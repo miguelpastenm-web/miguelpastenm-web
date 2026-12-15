@@ -17,6 +17,7 @@ Basadas en el [perfil de egreso de Ingeniería en Informática de Duoc UC](https
 |---|---|
 | Software de calidad en todo su ciclo de vida | Microservicios con pruebas JUnit 5 y Mockito |
 | Bases de datos relacionales y no relacionales | Relacionales: Oracle, MySQL, H2 y Room. No relacionales: MongoDB |
+| Análisis de datos y estadística | Python, pandas y matplotlib: análisis de 22.563 matrículas de educación superior |
 | Ingeniería de requisitos | Diagnóstico del problema y definición de un MVP |
 | Gestión de proyectos, tradicional y ágil | Trabajo en equipo con Trello y GitHub |
 | Aplicaciones móviles | Android con Kotlin y Jetpack Compose |
