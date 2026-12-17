@@ -2,8 +2,6 @@
 
 Estudio **Ingeniería en Informática** en Duoc UC. Me apasionan las **bases de datos**, avanzo hacia la **ciencia de datos** y quiero construir **sistemas con múltiples agentes** que trabajen sobre información confiable.
 
-[LinkedIn](https://www.linkedin.com/in/miguel-pasten-143824346/)
-
 ## Proyectos destacados
 
 | Proyecto | De qué trata | Tecnologías |
