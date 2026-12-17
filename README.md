@@ -27,6 +27,7 @@ Basadas en el [perfil de egreso de Ingeniería en Informática de Duoc UC](https
 Un equipo de agentes que responda preguntas sobre datos y revise su propio trabajo:
 
 ```mermaid
+%%{init: {'theme':'neutral'}}%%
 flowchart LR
     P([Pregunta]) --> O{Orquestador}
     O --> S[Agente SQL]
