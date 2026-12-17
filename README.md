@@ -13,6 +13,22 @@ Estudio **Ingeniería en Informática** en Duoc UC. Me apasionan las **bases de 
 
 ITUS y Matrículas parten de proyectos universitarios y se revisaron después de la entrega.
 
+## Lenguajes
+
+| Uso | Lenguajes |
+|---|---|
+| **Principal** | Python |
+| **Backend y apps** | Java · Kotlin |
+| **En la base de datos** | SQL · PL/SQL |
+| **Me interesan** | C · C++ |
+
+## Bases de datos
+
+| Tipo | Motores |
+|---|---|
+| **SQL** | Oracle · MySQL · PostgreSQL · SQLite |
+| **NoSQL** | MongoDB |
+
 ## Competencias en formación
 
 Con el lugar donde las practico:
@@ -20,7 +36,7 @@ Con el lugar donde las practico:
 | Competencia | En la práctica |
 |---|---|
 | Software de calidad en todo su ciclo de vida | Microservicios con pruebas JUnit 5 y Mockito |
-| Bases de datos relacionales y no relacionales | Relacionales: Oracle, MySQL, H2 y Room. No relacionales: MongoDB. Modelado en 3FN y persistencia políglota en ITUS |
+| Diseño de bases de datos | Modelado en 3FN y persistencia políglota en ITUS |
 | Análisis de datos y estadística | Python, pandas y matplotlib: análisis de 27.571 registros de matrícula de educación superior |
 | Ingeniería de requisitos | Diagnóstico del problema y definición de un MVP |
 | Gestión de proyectos, tradicional y ágil | Trabajo en equipo con Trello y GitHub |
