@@ -12,7 +12,7 @@ Estudio **Ingeniería en Informática** en Duoc UC y mi foco son los **datos**: 
 
 ## Cómo evolucionan
 
-Un repositorio por proyecto; cada mejora saldrá como versión con sus notas. Planificado para ITUS (sin hacer): sincronización por eventos, capa de análisis y Redis.
+Un repositorio por proyecto; cada mejora sale como versión con sus notas ([ITUS](https://github.com/miguelpastenm-web/acad-itus-arquitectura-poliglota/releases), [Matrículas](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases)). Planificado para ITUS (sin hacer): sincronización por eventos, capa de análisis y Redis.
 
 ## Lenguajes
 
