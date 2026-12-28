@@ -1,17 +1,18 @@
 ![Miguel Pastén · Ingeniería en Informática](banner.svg)
 
-Estudio **Ingeniería en Informática** en Duoc UC. Me apasionan las **bases de datos**, avanzo hacia la **ciencia de datos** y quiero construir **sistemas con múltiples agentes** que trabajen sobre información confiable.
+Estudio **Ingeniería en Informática** en Duoc UC y mi foco son los **datos**: modelar bases de datos y elegir el motor según la necesidad, apoyar decisiones con **estadística** y, a futuro, crear **agentes** que consulten datos y expliquen sus conclusiones.
 
 ## Proyectos destacados
 
 | Proyecto | De qué trata | Tecnologías |
 |---|---|---|
-| [ITUS · Gestión académica](https://github.com/miguelpastenm-web/acad-itus-arquitectura-poliglota) | Modelo en 3FN y dos bases de datos conectadas, cada una con su función | Oracle · PL/SQL · MongoDB · Docker |
+| [ITUS · Gestión académica](https://github.com/miguelpastenm-web/acad-itus-arquitectura-poliglota) (principal, en equipo) | Modelo en 3FN; cupos y choques de horario en PL/SQL, resistentes a concurrencia; sincronización de Oracle a MongoDB | Oracle · PL/SQL · MongoDB · Docker |
 | [Matrículas en Los Ríos](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios) | Análisis estadístico de la educación superior con datos abiertos | Python · pandas · matplotlib |
-| [MPAZ PRO 2.0](https://github.com/miguelpastenm-web/acad-MPAZ-PRO-2-App) | App de apoyo didáctico para 2.º Básico, con su backend | Kotlin · Compose · Spring Boot · MySQL |
-| [Sistema de Gestión Fronteriza](https://github.com/miguelpastenm-web/acad-sgf-fullstack-duoc) | Plataforma de microservicios para procesos fronterizos | Java 21 · Spring Cloud · Kafka · Oracle · Docker |
+| [Gestión Fronteriza](https://github.com/miguelpastenm-web/acad-sgf-fullstack-duoc) (en equipo) | Microservicios para procesos fronterizos | Java 21 · Spring Cloud · Kafka · Oracle · Docker |
 
-ITUS y Matrículas parten de proyectos universitarios y se revisaron después de la entrega.
+## Cómo evolucionan
+
+Un repositorio por proyecto; cada mejora saldrá como versión con sus notas. Planificado para ITUS (sin hacer): sincronización por eventos, capa de análisis y Redis.
 
 ## Lenguajes
 
