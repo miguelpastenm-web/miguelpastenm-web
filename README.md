@@ -13,7 +13,7 @@ Estudio **Ingeniería en Informática** en Duoc UC y mi foco son los **datos**: 
 
 ## Cómo evolucionan
 
-Un repositorio por proyecto; cada mejora sale como versión con sus notas ([ITUS](https://github.com/miguelpastenm-web/acad-itus-arquitectura-poliglota/releases), [Matrículas](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases), [MPAZ](https://github.com/miguelpastenm-web/acad-mpaz-pro/releases)). Planificado para ITUS (sin hacer): sincronización por eventos, capa de análisis y Redis.
+Un repositorio por proyecto; cada mejora sale como versión con sus notas ([ITUS](https://github.com/miguelpastenm-web/acad-itus-arquitectura-poliglota/releases), [Matrículas](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases), [Gestión Fronteriza](https://github.com/miguelpastenm-web/acad-gestion-fronteriza/releases), [MPAZ](https://github.com/miguelpastenm-web/acad-mpaz-pro/releases)). Planificado para ITUS (sin hacer): sincronización por eventos, capa de análisis y Redis.
 
 ## Lenguajes
 
