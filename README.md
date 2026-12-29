@@ -9,10 +9,11 @@ Estudio **Ingeniería en Informática** en Duoc UC y mi foco son los **datos**: 
 | [ITUS · Gestión académica](https://github.com/miguelpastenm-web/acad-itus-arquitectura-poliglota) (principal, en equipo) | Modelo en 3FN; cupos y choques de horario en PL/SQL, resistentes a concurrencia; sincronización de Oracle a MongoDB | Oracle · PL/SQL · MongoDB · Docker |
 | [Matrículas en Los Ríos](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios) | Análisis estadístico de la educación superior con datos abiertos | Python · pandas · matplotlib |
 | [Gestión Fronteriza](https://github.com/miguelpastenm-web/acad-sgf-fullstack-duoc) (en equipo) | Microservicios para procesos fronterizos | Java 21 · Spring Cloud · Kafka · Oracle · Docker |
+| [MPAZ PRO](https://github.com/miguelpastenm-web/acad-mpaz-pro) (en equipo) | App de apoyo didáctico para 2.º Básico, con su backend | Kotlin · Compose · Spring Boot · MySQL |
 
 ## Cómo evolucionan
 
-Un repositorio por proyecto; cada mejora sale como versión con sus notas ([ITUS](https://github.com/miguelpastenm-web/acad-itus-arquitectura-poliglota/releases), [Matrículas](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases)). Planificado para ITUS (sin hacer): sincronización por eventos, capa de análisis y Redis.
+Un repositorio por proyecto; cada mejora sale como versión con sus notas ([ITUS](https://github.com/miguelpastenm-web/acad-itus-arquitectura-poliglota/releases), [Matrículas](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases), [MPAZ](https://github.com/miguelpastenm-web/acad-mpaz-pro/releases)). Planificado para ITUS (sin hacer): sincronización por eventos, capa de análisis y Redis.
 
 ## Lenguajes
 
